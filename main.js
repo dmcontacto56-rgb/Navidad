@@ -30,6 +30,7 @@ function show(i) {
   $('#prev').disabled = cur === 0;
   $('#next').disabled = cur === secs.length - 1;
   $('#stage').scrollTop = 0;
+  const vid = $('#clipVideo'); if (vid && secs[cur].id !== 's-video') vid.pause();   // el video se detiene al cambiar de sección
   if (secs[cur].id === 's-luz') ghost && ghost.wake();
   if (secs[cur].id === 's-cover') revealName();
 }
@@ -263,12 +264,44 @@ $('#btnMotion').onclick = () => {
   if (ghost) ghost.element.style.display = on ? 'none' : '';
 };
 
+
+/* ---------- Metas de la semana ---------- */
+const WKEY = 'navidad_metas';
+function weekInit() {
+  const box = $('#week'); box.innerHTML = ''; let saved = [];
+  try { saved = JSON.parse(localStorage.getItem(WKEY) || '[]'); } catch (e) { /* ok */ }
+  const W = C.week, N = W.filter(w => !w.especial).length;
+  const count = () => {
+    const n = box.querySelectorAll('.week:not(.esp).lit').length;
+    $('#weekCount').textContent = `⭐ Estrellas encendidas: ${n}/${N}` + (n === N ? ' 🏆 ¡Feliz Navidad!' : '');
+    try { localStorage.setItem(WKEY, JSON.stringify([...box.children].map(b => b.classList.contains('lit')))); } catch (e) { /* ok */ }
+  };
+  W.forEach((w, i) => {
+    const b = document.createElement('button'); b.type = 'button';
+    b.className = 'week' + (w.especial ? ' esp' : '') + (saved[i] ? ' lit' : '');
+    b.innerHTML = `<span class="star">${saved[i] ? '⭐' : '☆'}</span><span class="ico">${w.icon}</span><b>${esc(w.d)}</b><span class="wt">${esc(w.t)}</span><small>${esc(w.r)}</small>`;
+    b.onclick = () => { const on = b.classList.toggle('lit'); b.querySelector('.star').textContent = on ? '⭐' : '☆'; on ? (cheer(), sparkle()) : click(); count(); };
+    box.append(b);
+  });
+  count();
+}
+let weekRound = [];
+$('#dice').onclick = () => {
+  click();
+  const btns = [...$('#week').querySelectorAll('button.week:not(.esp)')]; if (!btns.length) return;
+  let pool = btns.map((_, i) => i).filter(i => !weekRound.includes(i)); if (!pool.length) { weekRound = []; pool = btns.map((_, i) => i); }
+  const i = pool[Math.floor(Math.random() * pool.length)]; weekRound.push(i);
+  btns.forEach(b => b.classList.remove('pick')); btns[i].classList.add('pick'); btns[i].scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' }); sparkle();
+};
+$('#homeEnd').onclick = () => { click(); show(0); };
+
 /* ---------- arranque ---------- */
 fetch('content.json?v=1').then(r => r.json()).then(j => {
   C = j;
   setClickSound(C.meta.click);
   buildCover();
   drawReset();
+  weekInit();
   show(0);
 }).catch(err => {
   console.error('No se pudo cargar content.json', err);

@@ -28,6 +28,12 @@
 <!-- 0. LA LUZ VENCIÓ A LAS TINIEBLAS: solo oscuridad y el GhostCursor. Un clic y llega la luz. -->
 <section id="s-luz" data-title="La luz y las tinieblas" data-time="2 min" aria-label="Toca para que llegue la luz"></section>
 
+<!-- 2. VIDEO: El Niño Jesús, un relato de la Natividad (sección independiente) -->
+<section id="s-video" data-title="Video" data-time="18 min">
+  <div class="head"><h2 class="t"><span class="c5">🎬 El Niño Jesús:</span> <span class="c1">un relato</span> <span class="c3">de la Natividad</span></h2></div>
+  <div class="videoBox"><video id="clipVideo" controls playsinline preload="metadata" src="Navidad-Nino-Jesus.mp4" aria-label="El Niño Jesús: un relato de la Natividad"></video></div>
+</section>
+
 <!-- 1. PORTADA -->
 <section id="s-cover" data-title="Portada" data-time="3 min">
   <div class="coverGlow" aria-hidden="true"></div>
@@ -60,6 +66,14 @@
       <p class="tapHint" id="drawHint"></p>
     </div>
   </div>
+</section>
+
+<!-- 4. MISIÓN DE LA SEMANA -->
+<section id="s-week" data-title="Metas de la semana" data-time="4 min">
+  <div class="head"><h2 class="t"><span class="c5">🎯 Metas</span> <span class="c1">de la</span> <span class="c3">semana</span></h2><button class="dice big" id="dice">🎲 ¡Le toca al siguiente!</button></div>
+  <p class="weekNote">Toca una meta para marcarla como cumplida. Cada una enciende una estrella ⭐</p>
+  <div class="weekGrid" id="week"></div>
+  <div class="weekFoot"><b id="weekCount"></b><img class="logo" src="Nuevo-Simbolo-de-la-Iglesia.webp" alt="Símbolo de La Iglesia de Jesucristo de los Santos de los Últimos Días"><button id="homeEnd" class="big">🏠 Volver al inicio</button></div>
 </section>
 
 </main>

@@ -321,5 +321,63 @@
    "navidad": "Hageo anunció que vendría Aquel a quien todas las naciones desean (Hageo 2:7). Zacarías dijo que el Rey vendría humilde, montado en un asno (Zacarías 9:9). Jesús llegó humilde, en un pesebre.",
    "simbolo": "🫏 El Rey humilde · Zacarías 9:9"
   }
+ ],
+ "week": [
+  {
+   "icon": "🙏",
+   "d": "Ora cada noche",
+   "t": "Dale gracias al Padre Celestial por enviarnos a Jesús.",
+   "r": "Isaías 9:6"
+  },
+  {
+   "icon": "📖",
+   "d": "Lee la Navidad",
+   "t": "Lee con tu familia la historia del nacimiento de Jesús.",
+   "r": "Lucas 2:1–20"
+  },
+  {
+   "icon": "🌟",
+   "d": "Sé una estrella",
+   "t": "Haz algo en secreto por alguien, como una luz que guía a otros.",
+   "r": "Mateo 2:9–10"
+  },
+  {
+   "icon": "🎁",
+   "d": "Regala servicio",
+   "t": "Regala a alguien tu ayuda: lava los platos, ordena o escribe una notita.",
+   "r": "Mosíah 2:17"
+  },
+  {
+   "icon": "🎶",
+   "d": "Canta un himno",
+   "t": "Canta con tu familia un himno de Navidad.",
+   "r": "Lucas 2:13–14"
+  },
+  {
+   "icon": "🗣️",
+   "d": "Cuenta la historia",
+   "t": "Cuéntale a alguien qué libro del Antiguo Testamento hablaba de Jesús.",
+   "r": "Isaías 25:9"
+  },
+  {
+   "icon": "🎬",
+   "d": "Cine en familia",
+   "t": "Mira con tus papás «El Niño Jesús: Un relato de la Natividad».",
+   "r": "Lucas 2"
+  },
+  {
+   "icon": "💌",
+   "d": "Mamá a la capilla",
+   "t": "Invita a tu mamá a venir contigo a la capilla y a las actividades.",
+   "r": "Amós 5:4",
+   "especial": true
+  },
+  {
+   "icon": "💧",
+   "d": "Camino al bautismo",
+   "t": "Cuéntale a tu mamá lo que aprendes y ora para que quiera bautizarse.",
+   "r": "2 Nefi 31:17–20",
+   "especial": true
+  }
  ]
 }
