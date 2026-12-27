@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Valientes: Navidad · Le hemos esperado, y nos salvará</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ghostcursor.css?v=1">
+<link rel="stylesheet" href="flipcard.css?v=1">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body class="intro">
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="coverBg" id="coverBg" aria-hidden="true"></div>
+<header class="top">
+  <b class="brand"><span class="c1">Valientes</span> · <span class="c3">Navidad</span></b>
+  <span id="timer" class="timer" role="timer" aria-label="Cronómetro">00:00</span>
+  <button id="tStart" aria-label="Iniciar o pausar cronómetro">▶</button>
+  <button id="tReset" class="ghost" aria-label="Reiniciar cronómetro">↺</button>
+  <button id="btnSound" class="ghost" aria-label="Silenciar sonidos">🔊</button>
+  <button id="btnMotion" class="ghost" aria-label="Reducir animaciones">🐢</button>
+</header>
+<div id="bar" class="bar"></div>
+<main id="stage">
+
+<!-- 0. LA LUZ VENCIÓ A LAS TINIEBLAS: solo oscuridad y el GhostCursor. Un clic y llega la luz. -->
+<section id="s-luz" data-title="La luz y las tinieblas" data-time="2 min" aria-label="Toca para que llegue la luz"></section>
+
+<!-- 1. PORTADA -->
+<section id="s-cover" data-title="Portada" data-time="3 min">
+  <div class="coverGlow" aria-hidden="true"></div>
+  <p class="ribbon" id="ribbon"></p>
+  <button class="nameBig" id="nameBig"></button>
+  <blockquote class="verseCover"><q id="verseText"></q><small id="verseRef"></small></blockquote>
+  <p class="lessonRef" id="lessonRef"></p>
+</section>
+
+
+<!-- 2. LA NAVIDAD EN CADA LIBRO: sorteo de alumnos y cartas (FlipCard de React Bits) -->
+<section id="s-cartas" data-title="La Navidad en cada libro" data-time="30 min">
+  <div class="head"><h2 class="t"><span class="c5">🎄 La Navidad</span> <span class="c1">en cada</span> <span class="c3">libro</span></h2><button class="rs" id="drawReset">↺ Reiniciar</button></div>
+  <div class="drawInfo">
+    <span class="pill" id="roundInfo"></span>
+    <span class="pill" id="cardInfo"></span>
+    <span class="chips" id="chips" aria-label="Alumnos que ya leyeron en esta ronda"></span>
+  </div>
+  <div class="drawStage" id="drawStage">
+    <div class="drawIdle" id="drawIdle"><p class="note">Todo el Antiguo Testamento esperaba a Jesús.<br>¿Qué tiene que ver cada libro con la Navidad?</p></div>
+    <div class="nameFlash" id="nameFlash" hidden></div>
+    <div class="cardHolder" id="cardHolder" hidden></div>
+    <div class="drawEnd" id="drawEnd" hidden><b>🎉 ¡Feliz Navidad!</b><span>Todos los libros nos hablan de Jesús.</span><ul class="aportes" id="aportes"></ul></div>
+    <div class="drawCtl">
+      <button class="big" id="drawBtn">🎲 ¡Sortear!</button>
+      <div class="noteRow" id="noteRow" hidden>
+        <input id="noteIn" type="text" maxlength="140" autocomplete="off" aria-label="Lo que aportó el alumno (opcional)">
+        <button class="big ok" id="doneBtn" hidden>✔ Listo, ¡siguiente!</button>
+      </div>
+      <p class="tapHint" id="drawHint"></p>
+    </div>
+  </div>
+</section>
+
+</main>
+<nav class="bottom">
+  <button id="prev" class="ghost">◀ Atrás</button>
+  <div id="dots" class="dots" aria-label="Secciones"></div>
+  <span id="label" class="label"></span>
+  <button id="next">Siguiente ▶</button>
+  <button id="home" class="ghost" title="Volver al inicio" aria-label="Volver al inicio">🏠</button>
+</nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="turb" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feTurbulence id="turbNoise" type="fractalNoise" baseFrequency="0.006 0.012" numOctaves="2" seed="7" result="n"/><feDisplacementMap id="turbMap" in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
+<canvas id="fx" aria-hidden="true"></canvas>
+<script type="module" src="main.js?v=1"></script>
+<script>addEventListener('load',()=>setTimeout(()=>{const m=[];if(getComputedStyle(document.documentElement).getPropertyValue('--v').trim()!=='1')m.push('style.css');if(window.__app!==1)m.push('main.js (o content.json, ghostcursor.js, flipcard.js, cielo.js)');if(m.length){const d=document.createElement('div');d.style.cssText='position:fixed;z-index:99;left:8px;right:8px;top:70px;background:#fff3cd;border:2px solid #e0a800;padding:10px;border-radius:12px;font:700 14px sans-serif;color:#222';d.textContent='⚠ Archivos desactualizados o ausentes: '+m.join(', ')+'. Súbelos y recarga con Ctrl+Shift+R.';document.body.append(d)}},2500))</script>
+</body>
+</html>

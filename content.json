@@ -1,0 +1,325 @@
+{
+ "meta": {
+  "cover": "Natividad.jpg",
+  "click": "gota-de-agua.mp3"
+ },
+ "cover": {
+  "ribbon": "🎄 Última clase del año · 27 de diciembre",
+  "name": "Navidad",
+  "verse": "Le hemos esperado, y nos salvará",
+  "verseRef": "Isaías 25:9",
+  "lesson": "Jesucristo en todo el Antiguo Testamento"
+ },
+ "students": [
+  {
+   "n": "Keled"
+  },
+  {
+   "n": "Johan"
+  },
+  {
+   "n": "Ema"
+  },
+  {
+   "n": "Brisa"
+  },
+  {
+   "n": "Zari"
+  },
+  {
+   "n": "Nicte"
+  },
+  {
+   "n": "Sofi"
+  },
+  {
+   "n": "Marco"
+  },
+  {
+   "n": "Herman@",
+   "sub": "acompañante"
+  }
+ ],
+ "cartas": [
+  {
+   "id": "moises-abraham",
+   "titulo": "Moisés y Abraham",
+   "ref": "Moisés 1; Abraham 3",
+   "emoji": "🌌",
+   "img": "cartas/moises-abraham.jpg",
+   "pregunta": "¿Qué sentirían los ángeles al ver al Creador hecho bebé?",
+   "navidad": "Jesucristo es el Creador de la tierra y de mundos sin número. En Navidad, el Creador de todo vino a nacer como un bebé. Abraham vio que Jesús fue escogido desde antes para ser nuestro Salvador.",
+   "simbolo": "🌌 El Creador · Moisés 1; Abraham 3"
+  },
+  {
+   "id": "genesis",
+   "titulo": "Génesis",
+   "ref": "Génesis 1–50",
+   "emoji": "🌍",
+   "img": "cartas/genesis.jpg",
+   "pregunta": "¿Qué promesa de Dios se cumple en la Navidad?",
+   "navidad": "Dios prometió a Abraham que por su familia serían bendecidas todas las naciones. Esa promesa se cumplió cuando nació Jesús. Abraham también dijo que Dios proveería un cordero.",
+   "simbolo": "🐑 El Cordero · Génesis 22:8"
+  },
+  {
+   "id": "exodo",
+   "titulo": "Éxodo",
+   "ref": "Éxodo 1–40",
+   "emoji": "🌊",
+   "img": "cartas/exodo.jpg",
+   "pregunta": "¿Qué regalo de Dios te recuerda la Navidad?",
+   "navidad": "La Pascua anunciaba al Cordero sin defecto que salvaría al pueblo. Jesús nació para ser ese Cordero. Dios también dio maná, pan del cielo; Jesús es el Pan de vida.",
+   "simbolo": "🍞 El Pan de vida · Éxodo 12; 16"
+  },
+  {
+   "id": "levitico",
+   "titulo": "Levítico",
+   "ref": "Éxodo 35–40; Levítico 1; 4; 16; 19",
+   "emoji": "⛺",
+   "img": "cartas/levitico.jpg",
+   "pregunta": "¿Qué regalo le darías tú a Jesús?",
+   "navidad": "Los sacrificios sin defecto señalaban a Jesús, el sacrificio perfecto. Él nació para ofrecernos el mejor regalo: perdonar nuestros pecados.",
+   "simbolo": "🎁 El mejor regalo · Levítico 1; 16"
+  },
+  {
+   "id": "numeros",
+   "titulo": "Números",
+   "ref": "Números 11–14; 20–24; 27",
+   "emoji": "🐍",
+   "img": "cartas/numeros.jpg",
+   "pregunta": "¿Cómo te recuerda la estrella de Navidad a Jesús?",
+   "navidad": "Un profeta dijo que saldría una estrella de Jacob (Números 24:17), y una estrella guio a los magos hasta Jesús. La serpiente de bronce también apuntaba a Él.",
+   "simbolo": "⭐ La Estrella · Números 24:17"
+  },
+  {
+   "id": "deuteronomio",
+   "titulo": "Deuteronomio",
+   "ref": "Deuteronomio 6–8; 15; 18; 29–30; 34",
+   "emoji": "⛰️",
+   "img": "cartas/deuteronomio.jpg",
+   "pregunta": "¿Qué te enseñó Jesús que quieras recordar?",
+   "navidad": "Moisés prometió que vendría un profeta como él (Deuteronomio 18:15). Ese Profeta es Jesucristo, que nació en Belén y nos enseñó a amar a Dios.",
+   "simbolo": "📖 El gran Profeta · Deuteronomio 18:15"
+  },
+  {
+   "id": "josue",
+   "titulo": "Josué",
+   "ref": "Josué 1–8; 23–24",
+   "emoji": "🏺",
+   "img": "cartas/josue.jpg",
+   "pregunta": "¿Por qué le pusieron a Jesús ese nombre?",
+   "navidad": "El nombre Jesús es la forma griega de Josué, que significa «Jehová salva». Josué llevó al pueblo a su tierra; Jesús nos lleva de regreso a nuestro hogar con Dios.",
+   "simbolo": "✨ Un nombre que salva · Josué"
+  },
+  {
+   "id": "jueces",
+   "titulo": "Jueces",
+   "ref": "Jueces 2–4; 6–8; 13–16",
+   "emoji": "🎺",
+   "img": "cartas/jueces.jpg",
+   "pregunta": "¿Cómo puedes ser luz esta Navidad?",
+   "navidad": "Dios enviaba jueces para librar a Su pueblo; Jesús es el gran Libertador. Gedeón usó lámparas en la oscuridad, y Jesús es la Luz que llegó a la noche.",
+   "simbolo": "🕯️ La Luz · Jueces 7; Salmo 27:1"
+  },
+  {
+   "id": "rut",
+   "titulo": "Rut",
+   "ref": "Rut 1–4",
+   "emoji": "🌾",
+   "img": "cartas/rut.jpg",
+   "pregunta": "¿Qué sabes de Belén?",
+   "navidad": "Rut vivió en Belén y fue bisabuela del rey David. Siglos después, Jesús nació en esa misma ciudad, en la familia de David.",
+   "simbolo": "🌾 Belén, la ciudad de David · Rut 1; 4"
+  },
+  {
+   "id": "1-samuel",
+   "titulo": "1 Samuel",
+   "ref": "1 Samuel 1–18; 24–26",
+   "emoji": "🪨",
+   "img": "cartas/1-samuel.jpg",
+   "pregunta": "¿Por qué crees que avisaron primero a los pastores?",
+   "navidad": "El profeta Samuel ungió a David, un joven pastor de Belén. Años después, unos pastores de Belén fueron los primeros en ver al niño Jesús, el Buen Pastor.",
+   "simbolo": "🐑 El Pastor · 1 Samuel 16; Salmo 23:1"
+  },
+  {
+   "id": "2-samuel",
+   "titulo": "2 Samuel",
+   "ref": "2 Samuel 5–7; 11–12",
+   "emoji": "👑",
+   "img": "cartas/2-samuel.jpg",
+   "pregunta": "¿Qué clase de rey es Jesús?",
+   "navidad": "Dios prometió a David que uno de sus descendientes sería rey para siempre (2 Samuel 7:16). El ángel Gabriel le dijo a María que Jesús recibiría el trono de David.",
+   "simbolo": "👑 El Rey eterno · 2 Samuel 7"
+  },
+  {
+   "id": "1-reyes",
+   "titulo": "1 Reyes",
+   "ref": "1 Reyes 3; 6–9; 11–13; 17–22",
+   "emoji": "🏛️",
+   "img": "cartas/1-reyes.jpg",
+   "pregunta": "¿Qué regalos llevaron los magos?",
+   "navidad": "La reina de Sabá trajo regalos al sabio rey Salomón. Los magos también trajeron regalos a Jesús, un Rey aún más grande.",
+   "simbolo": "🎁 Regalos para el Rey · 1 Reyes 10"
+  },
+  {
+   "id": "2-reyes",
+   "titulo": "2 Reyes",
+   "ref": "2 Reyes 2–7; 16–25",
+   "emoji": "🔥",
+   "img": "cartas/2-reyes.jpg",
+   "pregunta": "¿Qué anunciaron los ángeles?",
+   "navidad": "Cuando Eliseo y su siervo estaban rodeados, Dios abrió los ojos del siervo y vio carros de fuego y ángeles (2 Reyes 6:17). En Navidad, los ángeles cantaron a los pastores.",
+   "simbolo": "👼 Los ángeles · 2 Reyes 6:17"
+  },
+  {
+   "id": "2-cronicas",
+   "titulo": "2 Crónicas",
+   "ref": "2 Crónicas 14–20; 26; 30",
+   "emoji": "🙏",
+   "img": "cartas/2-cronicas.jpg",
+   "pregunta": "¿Qué te da miedo y cómo te ayuda Jesús?",
+   "navidad": "Dios le dijo al rey Josafat que no tuviera miedo, porque la batalla era Suya. Los ángeles dijeron a los pastores que no tuvieran miedo, porque traían buenas noticias de gran gozo.",
+   "simbolo": "🙏 No temas · 2 Crónicas 20"
+  },
+  {
+   "id": "esdras",
+   "titulo": "Esdras",
+   "ref": "Esdras 1; 3–7",
+   "emoji": "🏗️",
+   "img": "cartas/esdras.jpg",
+   "pregunta": "¿Qué significa volver a casa para ti?",
+   "navidad": "Los israelitas regresaron del exilio a Jerusalén para reconstruir el templo. Jesús vino para llevarnos de regreso a casa con nuestro Padre Celestial.",
+   "simbolo": "🏠 Volver a casa · Esdras 1"
+  },
+  {
+   "id": "nehemias",
+   "titulo": "Nehemías",
+   "ref": "Nehemías 2; 4–6; 8",
+   "emoji": "🧱",
+   "img": "cartas/nehemias.jpg",
+   "pregunta": "¿A quién puedes servir esta Navidad?",
+   "navidad": "Nehemías dejó el palacio del rey para ayudar a su pueblo. Jesús dejó Su trono en el cielo y nació en un establo para ayudarnos a todos.",
+   "simbolo": "🧱 Un Salvador que sirve · Nehemías 2"
+  },
+  {
+   "id": "ester",
+   "titulo": "Ester",
+   "ref": "Ester 1–10",
+   "emoji": "👸",
+   "img": "cartas/ester.jpg",
+   "pregunta": "¿Por qué crees que Jesús nació en ese momento?",
+   "navidad": "Ester llegó a ser reina para una hora como esa (Ester 4:14); Jesús nació justo en el tiempo perfecto de Dios. Ester arriesgó su vida por su pueblo, y Jesús dio la Suya por todos.",
+   "simbolo": "⏰ El tiempo perfecto de Dios · Ester 4:14"
+  },
+  {
+   "id": "job",
+   "titulo": "Job",
+   "ref": "Job 1–3; 12–14; 19; 21–24; 38–40; 42",
+   "emoji": "⚖️",
+   "img": "cartas/job.jpg",
+   "pregunta": "¿De qué nos rescata Jesús?",
+   "navidad": "Job dijo que sabía que su Redentor vive (Job 19:25). Ese Redentor nació en Belén. En Navidad recordamos que Jesús vino a rescatarnos.",
+   "simbolo": "💛 El Redentor · Job 19:25"
+  },
+  {
+   "id": "salmos",
+   "titulo": "Salmos",
+   "ref": "Salmos 1–150",
+   "emoji": "🎵",
+   "img": "cartas/salmos.jpg",
+   "pregunta": "¿Cuál es tu villancico favorito?",
+   "navidad": "Los Salmos son canciones, como los villancicos. Hablan de Jesús como el Buen Pastor, la Luz y el Rey. Cantamos en Navidad porque Jesús nació.",
+   "simbolo": "🎶 Pastor y Luz · Salmos 23:1; 27:1"
+  },
+  {
+   "id": "proverbios-eclesiastes",
+   "titulo": "Proverbios y Eclesiastés",
+   "ref": "Proverbios 1–4; 15–16; 22; 31; Eclesiastés 1–3; 11–12",
+   "emoji": "💡",
+   "img": "cartas/proverbios-eclesiastes.jpg",
+   "pregunta": "¿Cómo podemos buscar a Jesús como los magos?",
+   "navidad": "Los magos fueron sabios porque buscaron a Jesús. Proverbios nos invita a confiar en el Señor, y Eclesiastés dice que hay un tiempo para todo: la Navidad es el tiempo de recibir al Salvador.",
+   "simbolo": "🧠 La verdadera sabiduría · Proverbios 3:5–6; Eclesiastés 3:1"
+  },
+  {
+   "id": "isaias",
+   "titulo": "Isaías",
+   "ref": "Isaías 1–12; 13–14; 22; 24–30; 35; 40–66",
+   "emoji": "📜",
+   "img": "cartas/isaias.jpg",
+   "pregunta": "¿Cuál nombre de Jesús te gusta más?",
+   "navidad": "Isaías profetizó que nacería un niño llamado Emanuel, «Dios con nosotros» (Isaías 7:14). También lo llamó Admirable, Consejero, Dios Fuerte, Padre Eterno y Príncipe de Paz (Isaías 9:6).",
+   "simbolo": "👶 Príncipe de Paz · Isaías 9:6"
+  },
+  {
+   "id": "jeremias",
+   "titulo": "Jeremías y Lamentaciones",
+   "ref": "Jeremías 1–3; 7; 16–18; 20; 31–33; 36–39; Lamentaciones 1; 3",
+   "emoji": "🏺",
+   "img": "cartas/jeremias.jpg",
+   "pregunta": "¿Por qué será Jesús un «renuevo»?",
+   "navidad": "Jeremías anunció que Dios levantaría un Renuevo justo, un Rey sabio (Jeremías 23:5), y prometió un nuevo convenio. Jesús lo hizo posible con Su nacimiento y Su sacrificio.",
+   "simbolo": "🌱 El Renuevo · Jeremías 23:5; 33:15"
+  },
+  {
+   "id": "ezequiel",
+   "titulo": "Ezequiel",
+   "ref": "Ezequiel 1–3; 33–34; 36–37; 47",
+   "emoji": "👁️",
+   "img": "cartas/ezequiel.jpg",
+   "pregunta": "¿Cómo te cuida Jesús?",
+   "navidad": "Dios dijo por Ezequiel que Él mismo buscaría a Sus ovejas (Ezequiel 34:11). Jesús es el Buen Pastor, y los pastores fueron los primeros en recibir la noticia de Su nacimiento.",
+   "simbolo": "🐑 El Buen Pastor · Ezequiel 34"
+  },
+  {
+   "id": "daniel",
+   "titulo": "Daniel",
+   "ref": "Daniel 1–7",
+   "emoji": "🦁",
+   "img": "cartas/daniel.jpg",
+   "pregunta": "¿Por qué Jesús es nuestra roca firme?",
+   "navidad": "Daniel vio una piedra cortada sin manos que llenaría toda la tierra (Daniel 2:34–35), imagen del reino de Cristo. Jesús vino a establecer el reino de Dios.",
+   "simbolo": "🪨 La Roca · Daniel 2"
+  },
+  {
+   "id": "oseas-joel",
+   "titulo": "Oseas y Joel",
+   "ref": "Oseas 1–6; 10–14; Joel",
+   "emoji": "💞",
+   "img": "cartas/oseas-joel.jpg",
+   "pregunta": "¿Cómo muestra Dios Su amor en Navidad?",
+   "navidad": "Oseas escribió que Dios llamó a Su Hijo de Egipto (Oseas 11:1): José y María llevaron a Jesús a Egipto y volvieron. Joel prometió que Dios derramaría Su Espíritu.",
+   "simbolo": "🕊️ El amor de Dios · Oseas 11:1; Joel 2:28"
+  },
+  {
+   "id": "amos-abdias-jonas",
+   "titulo": "Amós, Abdías y Jonás",
+   "ref": "Amós; Abdías; Jonás",
+   "emoji": "🐋",
+   "img": "cartas/amos-abdias-jonas.jpg",
+   "pregunta": "¿Quién necesita escuchar de Jesús esta Navidad?",
+   "navidad": "Jesús dijo que la señal de Jonás apuntaba a Él (Mateo 12:40). Dios envió a Jonás a Nínive porque ama a todos, y Jesús vino para todo el mundo.",
+   "simbolo": "🌎 Un Salvador para todos · Jonás 3"
+  },
+  {
+   "id": "miqueas-sofonias",
+   "titulo": "Miqueas, Nahúm, Habacuc y Sofonías",
+   "ref": "Miqueas; Nahúm; Habacuc; Sofonías",
+   "emoji": "🏛️",
+   "img": "cartas/miqueas-sofonias.jpg",
+   "pregunta": "¿Cómo supieron los magos dónde buscar?",
+   "navidad": "Miqueas dijo que el Gobernante de Israel nacería en Belén Efrata (Miqueas 5:2). Sofonías habla de un Dios que está en medio de nosotros y se alegra con cánticos. ¡La profecía más navideña!",
+   "simbolo": "📍 Belén · Miqueas 5:2; Sofonías 3:17"
+  },
+  {
+   "id": "hageo-zacarias",
+   "titulo": "Hageo y Zacarías",
+   "ref": "Hageo 1–2; Zacarías 1–4; 7–14",
+   "emoji": "✨",
+   "img": "cartas/hageo-zacarias.jpg",
+   "pregunta": "¿Por qué crees que Jesús vino de forma humilde?",
+   "navidad": "Hageo anunció que vendría Aquel a quien todas las naciones desean (Hageo 2:7). Zacarías dijo que el Rey vendría humilde, montado en un asno (Zacarías 9:9). Jesús llegó humilde, en un pesebre.",
+   "simbolo": "🫏 El Rey humilde · Zacarías 9:9"
+  }
+ ]
+}
